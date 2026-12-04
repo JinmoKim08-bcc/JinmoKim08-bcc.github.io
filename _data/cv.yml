@@ -1,14 +1,14 @@
 cv:
   name: Jinmo Kim
-  label: Ph.D. Candidate
+  label: Ph.D.
   email: jmkim@dgist.ac.kr
-  location: Daegu, Korea
-  summary: Ph.D. candidate at DGIST developing signal processing and deep learning methods for neural time series, with a focus on the periodic and aperiodic components of neural activity in Parkinson's disease and decision making.
+  # location: Daegu, Korea
+  # summary: Ph.D. candidate at DGIST developing signal processing and deep learning methods for neural time series, with a focus on the periodic and aperiodic components of neural activity in Parkinson's disease and decision making.
 
-  address:
-    street: R2-101, DGIST
-    city: Daegu
-    region: Korea
+  # address:
+  #   street: R2-101, DGIST
+  #   city: Daegu
+  #   region: Korea
 
   sections:
     Education:
@@ -52,12 +52,12 @@ cv:
         date: 2018
         awarder: DGIST
 
-    Current Projects:
-      - bullet: "**Integrated platform for all-in-one wireless brain function control**, National Research Foundation of Korea (NRF), 2024.06 – present"
-      - bullet: "**The Prefrontal Circuit Motifs in Healthy and Diseased Brains with Abnormalities in Sensory and Cognitive Function**, Korea Brain Research Institute (KBRI)"
-      - bullet: "**A Development of Brain Signal Decoding Technology for the Treatment of Schizophrenia-Related Sensory-Perceptual Abnormalities Using Explainable Artificial Intelligence**, National Research Foundation of Korea (NRF)"
-      - bullet: "**Digital Neuralwalk Project: Natural Gait Through Spinal Cord Neural Signal Decoding and Artificial Muscle Actuation**, Participant, National Research Foundation of Korea (NRF)"
-      - bullet: "**Brain Engineering Convergence Research Center**, National Research Foundation of Korea (NRF)"
+    # Current Projects:
+    #   - bullet: "**Integrated platform for all-in-one wireless brain function control**, National Research Foundation of Korea (NRF), 2024.06 – present"
+    #   - bullet: "**The Prefrontal Circuit Motifs in Healthy and Diseased Brains with Abnormalities in Sensory and Cognitive Function**, Korea Brain Research Institute (KBRI)"
+    #   - bullet: "**A Development of Brain Signal Decoding Technology for the Treatment of Schizophrenia-Related Sensory-Perceptual Abnormalities Using Explainable Artificial Intelligence**, National Research Foundation of Korea (NRF)"
+    #   - bullet: "**Digital Neuralwalk Project: Natural Gait Through Spinal Cord Neural Signal Decoding and Artificial Muscle Actuation**, Participant, National Research Foundation of Korea (NRF)"
+    #   - bullet: "**Brain Engineering Convergence Research Center**, National Research Foundation of Korea (NRF)"
 
     Reviewer Experience:
       - bullet: "IEEE Transactions on Molecular, Biological, and Multi-Scale Communications"
