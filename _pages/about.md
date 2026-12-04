@@ -32,6 +32,41 @@ latest_posts:
   .post article h4 { clear: both; padding-top: 0.5rem; }
 </style>
 
+<!-- Link icons at the bottom of the page (set in _data/socials.yml): smaller icons in a row, each with a text label under it.
+     Icon size: change 2.5rem. To label another icon, add a line like the ones below; the title is the key name
+     in socials.yml with "_" replaced by a space and the first letter capitalized (e.g. research_gate_profile becomes "Research gate profile"). -->
+<style>
+  .social .contact-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 2rem;
+    font-size: 2.5rem;
+    margin-bottom: 0.9rem;
+  }
+  .social .contact-icons a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+  }
+  .social .contact-icons a::after {
+    font-family: var(--global-font-family, inherit);
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: 0.4rem;
+    color: var(--global-text-color-light);
+  }
+  .social .contact-icons a[title="Cv pdf"]::after { content: "CV"; }
+  .social .contact-icons a[title="Email"]::after { content: "Email"; }
+  .social .contact-icons a[title="Scholar userid"]::after { content: "Google Scholar"; }
+  .social .contact-icons a[title="Research gate profile"]::after { content: "ResearchGate"; }
+  .social .contact-icons a[title="Github username"]::after { content: "GitHub"; }
+  .social .contact-icons a[title="Linkedin username"]::after { content: "LinkedIn"; }
+  .social .contact-icons a[title="Orcid id"]::after { content: "ORCID"; }
+</style>
+
 I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea.
 
 I develop signal processing and deep learning methods for neural time series, with a focus on separating the periodic (oscillatory) and aperiodic (non-oscillatory) components of neural activity. I apply these methods to Parkinson's disease and decision making, combining computational analysis with in vivo electrophysiology.
