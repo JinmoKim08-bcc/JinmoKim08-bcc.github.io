@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jinmokim08-bcc.github.io/sitemap.xml
