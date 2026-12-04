@@ -10,6 +10,19 @@ nav_order: 2
 <!-- _pages/publications.md -->
 <!-- Entries come from _bibliography/papers.bib. Within each category they are listed in the order they appear in that file. -->
 
+<!-- Venue badges (the abbr field in papers.bib): small gray outlined labels instead of the theme's full-width colored bars. -->
+<style>
+  .publications ol.bibliography li .abbr abbr {
+    max-width: max-content;
+    background-color: transparent;
+    color: var(--global-text-color-light) !important;
+    border: 1px solid var(--global-text-color-light);
+    font-weight: 500;
+    padding: 0.2rem 0.6rem;
+    letter-spacing: 0.02em;
+  }
+</style>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
