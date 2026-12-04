@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Ph.D. in Engineering, Department of Electrical Engineering and Computer Science, DGIST
 
@@ -30,6 +30,8 @@ latest_posts:
 <style>
   .profile { max-width: 160px; }
   .post article h4 { clear: both; padding-top: 0.5rem; }
+  /* The theme writes the "selected publications" heading in lowercase; show it as "Selected publications". */
+  .post article h2::first-letter { text-transform: uppercase; }
 </style>
 
 <!-- Link icons at the bottom of the page (set in _data/socials.yml): smaller icons in a row, each with a text label under it.
@@ -67,7 +69,7 @@ latest_posts:
   .social .contact-icons a[title="Orcid id"]::after { content: "ORCID"; }
 </style>
 
-I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), South Korea.
+I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), South Korea, where I was advised by [Prof. Ji-Woong Choi](https://scholar.google.com/citations?user=V2I9oYMAAAAJ) and co-advised by [Prof. Jong-Cheol Rah](https://scholar.google.com/citations?user=xEKW7aoAAAAJ).
 
 I analyze time-series neural recordings (spikes, LFP, and EEG) and develop analytical methods to characterize complex neural signals. I apply and develop deep learning frameworks for decoding neural population activity, decomposing signals into periodic (oscillatory) and aperiodic (non-oscillatory) components at high temporal resolution, and predicting behavioral states from multimodal data. I also work on cross-modal knowledge distillation, which maintains comparable predictive performance when some modalities are unavailable.
 
