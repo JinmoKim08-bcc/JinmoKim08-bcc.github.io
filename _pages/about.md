@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. candidate, Department of Electrical Engineering and Computer Science from DGIST #, from  <a href='https://www.dgist.ac.kr/'>DGIST</a>
+subtitle: Ph.D. in Engineering, Department of Electrical Engineering and Computer Science, DGIST
 
 profile:
   align: left
@@ -32,7 +32,7 @@ latest_posts:
   .post article h4 { clear: both; padding-top: 0.5rem; }
 </style>
 
-I am a Ph.D. candidate in the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea.
+I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea.
 
 I develop signal processing and deep learning methods for neural time series, with a focus on separating the periodic (oscillatory) and aperiodic (non-oscillatory) components of neural activity. I apply these methods to Parkinson's disease and decision making, combining computational analysis with in vivo electrophysiology.
 
