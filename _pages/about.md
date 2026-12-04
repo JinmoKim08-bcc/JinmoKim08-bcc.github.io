@@ -6,7 +6,7 @@ subtitle: Ph.D. candidate, Department of Electrical Engineering and Computer Sci
 
 profile:
   align: right
-  image: # put your photo in assets/img/ and write its file name here (e.g. my_photo.jpg)
+  image: jinmo.png # put your photo in assets/img/ and write its file name here (e.g. my_photo.jpg)
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>R2-101, DGIST</p>
