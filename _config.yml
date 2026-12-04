@@ -358,7 +358,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Kim]
+  last_name: [Kim, "Kim*"] # "Kim*" keeps the underline on my name where it carries the equal-contribution mark
   first_name: [J.]
 
   style: apa

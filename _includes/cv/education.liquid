@@ -13,7 +13,9 @@
 {% comment %}
   Shared CV page style. The CV layout does not print the body of _pages/cv.md, so page-wide CSS lives here:
   this template is always rendered on the CV page. It removes the bullet dots from the plain list sections
-  (Research Interests, Reviewer Experience, and any other section made of "bullet" entries).
+  (any section made of "bullet" entries) and gives Research Interests and Reviewer Experience their own look.
+  Those two are matched by section name: the id in the selectors is the section title in lowercase with "-" for spaces,
+  so renaming a section in _data/cv.yml means updating the id here too.
 {% endcomment %}
 <style>
   .cv .card ul.list-group {
@@ -23,6 +25,35 @@
   }
   .cv .card ul.list-group:last-child {
     margin-bottom: 0;
+  }
+
+  /* Research Interests: each item is a small outlined label (same look as the Programming labels in Skills); they wrap onto more lines as needed. */
+  .cv .card h3#research-interests + div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-top: 0.25rem;
+  }
+  .cv .card h3#research-interests + div ul.list-group {
+    margin: 0;
+  }
+  .cv .card h3#research-interests + div li {
+    border: 1px solid var(--global-text-color-light);
+    border-radius: 0.25rem;
+    padding: 0.15rem 0.7rem;
+  }
+
+  /* Reviewer Experience: one journal per line, in italics, with a thin bar on the left. */
+  .cv .card h3#reviewer-experience + div ul.list-group {
+    margin: 0 0 0.6rem;
+  }
+  .cv .card h3#reviewer-experience + div ul.list-group:last-child {
+    margin-bottom: 0;
+  }
+  .cv .card h3#reviewer-experience + div li {
+    border-left: 2px solid var(--global-text-color-light);
+    padding: 0.1rem 0 0.1rem 0.75rem;
+    font-style: italic;
   }
 </style>
 

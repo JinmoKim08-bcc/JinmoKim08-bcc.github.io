@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Publications by category in reverse chronological order.
+description: "* Equal contribution, † Corresponding author"
 nav: true
 nav_order: 2
 ---
