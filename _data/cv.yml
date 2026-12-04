@@ -15,14 +15,17 @@ cv:
       - institution: Daegu Gyeongbuk Institute of Science and Technology (DGIST)
         studyType: Ph.D.
         area: Electrical Engineering and Computer Science
-        advisor: Ji-Woong Choi
-        co_advisor: Jong-Cheol Rah
+        dissertation: "Machine Learning-Based Frameworks for Neural Signal Decomposition, Decoding, and Analysis"
+        advisor: Prof. Ji-Woong Choi
+        co_advisor: Dr. Jong-Cheol Rah
         start_date: 2019-02
         end_date: 2026-02
 
       - institution: Daegu Gyeongbuk Institute of Science and Technology (DGIST)
         studyType: B.S.
         area: Convergence Engineering
+        thesis: "Probabilistic Inference of Emotion in Text by Using Deep Learning Technology"
+        advisors: "Prof. Suha Kwak & Prof. Taehun Lim"
         start_date: 2015-03
         end_date: 2019-02
 
