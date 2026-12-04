@@ -13,6 +13,35 @@
   .cv .card ul.list-group:last-child {
     margin-bottom: 0;
   }
+
+  /* Research Interests: each item is a small outlined label (same look as the Programming labels in Skills); they wrap onto more lines as needed. */
+  .cv .card h3#research-interests + div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-top: 0.25rem;
+  }
+  .cv .card h3#research-interests + div ul.list-group {
+    margin: 0;
+  }
+  .cv .card h3#research-interests + div li {
+    border: 1px solid var(--global-text-color-light);
+    border-radius: 0.25rem;
+    padding: 0.15rem 0.7rem;
+  }
+
+  /* Reviewer Experience: one journal per line, in italics, with a thin bar on the left. */
+  .cv .card h3#reviewer-experience + div ul.list-group {
+    margin: 0 0 0.6rem;
+  }
+  .cv .card h3#reviewer-experience + div ul.list-group:last-child {
+    margin-bottom: 0;
+  }
+  .cv .card h3#reviewer-experience + div li {
+    border-left: 2px solid var(--global-text-color-light);
+    padding: 0.1rem 0 0.1rem 0.75rem;
+    font-style: italic;
+  }
 </style> <ul class="card-text font-weight-light list-group list-group-flush" style="list-style: none; padding-left: 0; margin-bottom: 0"> <li class="list-group-item" style="padding: 0.6rem 0"> <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem"> <strong>Daegu Gyeongbuk Institute of Science and Technology (DGIST)</strong> <span style="white-space: nowrap">2019.02 - 2026.02</span> </div> <div> Ph.D., Electrical Engineering and Computer Science </div> <div style="margin-top: 0.25rem; font-size: 0.9em"> <span style="opacity: 0.6">Dissertation</span> <em>Machine Learning-Based Frameworks for Neural Signal Decomposition, Decoding, and Analysis</em> </div> <div style="display: flex; flex-wrap: wrap; column-gap: 1.75rem; margin-top: 0.25rem; font-size: 0.9em"> <span><span style="opacity: 0.6">Advisor</span> Prof. Ji-Woong Choi</span> <span><span style="opacity: 0.6">Co-advisor</span> Dr. Jong-Cheol Rah</span> </div> </li> <li class="list-group-item" style="padding: 0.6rem 0"> <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem"> <strong>Daegu Gyeongbuk Institute of Science and Technology (DGIST)</strong> <span style="white-space: nowrap">2015.03 - 2019.02</span> </div> <div> B.S., Convergence Engineering </div> <div style="margin-top: 0.25rem; font-size: 0.9em"> <span style="opacity: 0.6">Thesis</span> <em>Probabilistic Inference of Emotion in Text by Using Deep Learning Technology</em> </div> <div style="display: flex; flex-wrap: wrap; column-gap: 1.75rem; margin-top: 0.25rem; font-size: 0.9em"> <span><span style="opacity: 0.6">Advisors</span> Prof. Suha Kwak &amp; Prof. Taehun Lim</span> </div> </li> </ul> </div> </div> <a class="anchor" id="research-interests"></a> <div class="card mt-3 p-3"> <h3 class="card-title font-weight-medium">Research Interests</h3> <div> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Signal processing for time series analysis </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Periodic (oscillatory) and aperiodic (non-oscillatory) components of neural activity </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Neural population activity and dimensionality reduction </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Parkinson’s disease </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Decision making </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Deep learning </li> </ul> </div> </div> <a class="anchor" id="skills"></a> <div class="card mt-3 p-3"> <h3 class="card-title font-weight-medium">Skills</h3> <div> <div class="card-text font-weight-light"> <div style="display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: 0.2rem; padding: 0.6rem 0"> <div style="flex: 0 0 10rem"><strong>Surgery</strong></div> <div style="flex: 1 1 18rem"> <div style="margin-bottom: 0.2rem">Stereotaxic surgery (electrophysiological recording, chronic probe implantation)</div> </div> </div> <div style="display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: 0.2rem; padding: 0.6rem 0"> <div style="flex: 0 0 10rem"><strong>Recording systems</strong></div> <div style="flex: 1 1 18rem"> <div style="margin-bottom: 0.2rem">NeuroNexus probe + Tucker-Davis Technologies recording/stimulation system</div> <div style="margin-bottom: 0.2rem">Neuropixels probe (version 1) + NI equipment + synchronized camera with TTL pulse</div> </div> </div> <div style="display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: 0.2rem; padding: 0.6rem 0"> <div style="flex: 0 0 10rem"><strong>Programming</strong></div> <div style="flex: 1 1 18rem"> <div style="display: flex; flex-wrap: wrap; gap: 0.4rem"> <span style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap">C</span> <span style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap">Python</span> <span style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap">PyTorch</span> <span style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap">TensorFlow</span> <span style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap">MATLAB</span> </div> </div> </div> </div> </div> </div> <a class="anchor" id="awards"></a> <div class="card mt-3 p-3"> <h3 class="card-title font-weight-medium">Awards</h3> <div> <ul class="card-text font-weight-light list-group list-group-flush" style="list-style: none; padding-left: 0; margin-bottom: 0"> <li class="list-group-item" style="padding: 0.6rem 0"> <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem"> <strong>IPESK Next-Generation Engineering Researcher</strong> <span style="white-space: nowrap">2025</span> </div> <div>Institute for Promotion of Engineering and Science of Korea</div> </li> <li class="list-group-item" style="padding: 0.6rem 0"> <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem"> <strong>Best Presentation Award</strong> <span style="white-space: nowrap">2022</span> </div> <div>Korean Society for Brain and Neural Sciences</div> </li> <li class="list-group-item" style="padding: 0.6rem 0"> <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem"> <strong>Excellent Project Award</strong> <span style="white-space: nowrap">2018</span> </div> <div>DGIST</div> </li> </ul> </div> </div> <a class="anchor" id="reviewer-experience"></a> <div class="card mt-3 p-3"> <h3 class="card-title font-weight-medium">Reviewer Experience</h3> <div> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">IEEE Transactions on Molecular, Biological, and Multi-Scale Communications </li> </ul> <ul class="card-text font-weight-light list-group list-group-flush"> <li class="list-group-item">Measurement Science and Technology </li> </ul> </div> </div> </div> </article> </div> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Jinmo Kim. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
@@ -33,7 +62,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "Publications by category in reverse chronological order.",
+          description: "* Equal contribution, † Corresponding author",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
