@@ -67,9 +67,9 @@ latest_posts:
   .social .contact-icons a[title="Orcid id"]::after { content: "ORCID"; }
 </style>
 
-I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea.
+I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), South Korea.
 
-I develop signal processing and deep learning methods for neural time series, with a focus on separating the periodic (oscillatory) and aperiodic (non-oscillatory) components of neural activity. I apply these methods to Parkinson's disease and decision making, combining computational analysis with in vivo electrophysiology.
+I analyze time-series neural recordings (spikes, LFP, and EEG) and develop analytical methods to characterize complex neural signals. I apply and develop deep learning frameworks for decoding neural population activity, decomposing signals into periodic (oscillatory) and aperiodic (non-oscillatory) components at high temporal resolution, and predicting behavioral states from multimodal data. I also work on cross-modal knowledge distillation, which maintains comparable predictive performance when some modalities are unavailable.
 
 #### Research interests
 
