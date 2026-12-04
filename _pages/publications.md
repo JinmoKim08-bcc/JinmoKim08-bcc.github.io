@@ -21,6 +21,12 @@ nav_order: 2
     padding: 0.2rem 0.6rem;
     letter-spacing: 0.02em;
   }
+  /* Center the badge in the left column. Only on wider screens: on phones the column sits above the title, where left-aligned reads better. */
+  @media (min-width: 576px) {
+    .publications ol.bibliography li .abbr {
+      text-align: center;
+    }
+  }
 </style>
 
 <!-- Bibsearch Feature -->
