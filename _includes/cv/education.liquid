@@ -7,6 +7,22 @@
   Dates are written there as YYYY-MM and shown here as YYYY.MM; an entry without end_date shows "Present".
 {% endcomment %}
 
+{% comment %}
+  Shared CV page style. The CV layout does not print the body of _pages/cv.md, so page-wide CSS lives here:
+  this template is always rendered on the CV page. It removes the bullet dots from the plain list sections
+  (Research Interests, Reviewer Experience, and any other section made of "bullet" entries).
+{% endcomment %}
+<style>
+  .cv .card ul.list-group {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0.45rem;
+  }
+  .cv .card ul.list-group:last-child {
+    margin-bottom: 0;
+  }
+</style>
+
 <ul class="card-text font-weight-light list-group list-group-flush" style="list-style: none; padding-left: 0; margin-bottom: 0">
   {% for entry in entries %}
     {% assign start_text = entry.start_date | append: '' | replace: '-', '.' %}

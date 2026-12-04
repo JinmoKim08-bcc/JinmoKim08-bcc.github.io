@@ -36,11 +36,14 @@ cv:
 
     Skills:
       - name: Surgery
-        keywords: "Stereotaxic surgery (electrophysiological recording, chronic probe implantation)"
+        keywords:
+          - "Stereotaxic surgery (electrophysiological recording, chronic probe implantation)"
       - name: Recording systems
-        keywords: "NeuroNexus probe + Tucker-Davis Technologies recording/stimulation system; Neuropixels probe (version 1) + NI equipment + synchronized camera with TTL pulse"
+        keywords:
+          - "NeuroNexus probe + Tucker-Davis Technologies recording/stimulation system"
+          - "Neuropixels probe (version 1) + NI equipment + synchronized camera with TTL pulse"
       - name: Programming
-        keywords: "C, Python (PyTorch, TensorFlow), MATLAB"
+        tags: [C, Python, PyTorch, TensorFlow, MATLAB]
 
     Awards:
       - title: IPESK Next-Generation Engineering Researcher

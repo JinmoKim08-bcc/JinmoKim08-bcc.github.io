@@ -1,0 +1,30 @@
+{% comment %}
+  Local override of the al_folio_cv Awards template, in the same style as education.liquid.
+  Line 1: award title (bold) on the left, year on the right.
+  Line 2: awarder. Line 3 (only when given): summary.
+  Data comes from the Awards section of _data/cv.yml (fields: title, date, awarder, url, summary).
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush" style="list-style: none; padding-left: 0; margin-bottom: 0">
+  {% for entry in entries %}
+    {% assign year = entry.date | append: '' | split: '-' | first %}
+    <li class="list-group-item" style="padding: 0.6rem 0">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem">
+        <strong>
+          {%- if entry.url -%}
+            <a href="{{ entry.url }}">{{ entry.title }}</a>
+          {%- else -%}
+            {{ entry.title }}
+          {%- endif -%}
+        </strong>
+        <span style="white-space: nowrap">{{ year }}</span>
+      </div>
+      {% if entry.awarder %}
+        <div>{{ entry.awarder }}</div>
+      {% endif %}
+      {% if entry.summary %}
+        <div style="margin-top: 0.25rem; font-size: 0.9em">{{ entry.summary }}</div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

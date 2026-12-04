@@ -1,0 +1,33 @@
+{% comment %}
+  Local override of the al_folio_cv Skills template, in the same style as education.liquid and awards.liquid.
+  Each skill is one row: the name (bold) in a fixed-width left column, the details on the right.
+  Data comes from the Skills section of _data/cv.yml:
+    name     - the label on the left
+    keywords - a list; each item is shown on its own line
+    tags     - a list; each item is shown as a small outlined label (good for short items such as languages)
+  On narrow screens the details move below the name.
+{% endcomment %}
+
+<div class="card-text font-weight-light">
+  {% for entry in entries %}
+    <div style="display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: 0.2rem; padding: 0.6rem 0">
+      <div style="flex: 0 0 10rem"><strong>{{ entry.name }}</strong></div>
+      <div style="flex: 1 1 18rem">
+        {% for keyword in entry.keywords %}
+          <div style="margin-bottom: 0.2rem">{{ keyword }}</div>
+        {% endfor %}
+        {% if entry.tags %}
+          <div style="display: flex; flex-wrap: wrap; gap: 0.4rem">
+            {% for tag in entry.tags %}
+              <span
+                style="border: 1px solid var(--global-text-color-light); border-radius: 0.25rem; padding: 0.05rem 0.55rem; font-size: 0.9em; white-space: nowrap"
+              >
+                {{- tag -}}
+              </span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
