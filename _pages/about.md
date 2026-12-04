@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. candidate, Department of Electrical Engineering and Computer Science, <a href='https://www.dgist.ac.kr/'>DGIST</a>
+subtitle: Ph.D. candidate, Department of Electrical Engineering and Computer Science from DGIST #, from  <a href='https://www.dgist.ac.kr/'>DGIST</a>
 
 profile:
-  align: right
+  align: left
   image: jinmo.png # put your photo in assets/img/ and write its file name here (e.g. my_photo.jpg)
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>R2-101, DGIST</p>
-    <p>Daegu, Korea</p>
+  # more_info: >
+  #   <p>R2-101, DGIST</p>
+  #   <p>Daegu, Korea</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -25,6 +25,12 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+<!-- Photo size: change 160px to make the profile photo larger or smaller. The h4 rule keeps "Research interests" below the photo. -->
+<style>
+  .profile { max-width: 160px; }
+  .post article h4 { clear: both; padding-top: 0.5rem; }
+</style>
 
 I am a Ph.D. candidate in the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea.
 
