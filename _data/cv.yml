@@ -13,9 +13,15 @@ cv:
   sections:
     Education:
       - institution: Daegu Gyeongbuk Institute of Science and Technology (DGIST)
-        location: Daegu, Korea
+        studyType: Ph.D.
         area: Electrical Engineering and Computer Science
-        studyType: Combined B.S., M.S. & Ph.D.
+        advisor: Ji-Woong Choi
+        start_date: 2019-02
+        end_date: 2026-02
+
+      - institution: Daegu Gyeongbuk Institute of Science and Technology (DGIST)
+        studyType: B.S.
+        area: Electrical Engineering and Computer Science
         start_date: 2015-03
         end_date: 2019-02
 

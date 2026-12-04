@@ -1,0 +1,28 @@
+{% comment %}
+  Local override of the al_folio_cv Education template.
+  Left: institution (bold) and degree, area. Right: advisor (bold) and period.
+  Data comes from the Education section of _data/cv.yml.
+  Dates are written there as YYYY-MM and shown here as YYYY.MM; an entry without end_date shows "Present".
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    {% assign start_text = entry.start_date | append: '' | replace: '-', '.' %}
+    {% assign end_text = entry.end_date | append: '' | replace: '-', '.' | default: 'Present' %}
+    <li class="list-group-item">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem">
+        <strong>{{ entry.institution }}</strong>
+        {% if entry.advisor %}
+          <strong style="text-align: right">Advisor: {{ entry.advisor }}</strong>
+        {% endif %}
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem">
+        <span>
+          {{ entry.studyType }}
+          {%- if entry.area %}, {{ entry.area }}{% endif %}
+        </span>
+        <span style="white-space: nowrap">{{ start_text }} - {{ end_text }}</span>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
