@@ -6,7 +6,8 @@
   Line 4 (only when given): Advisor (or Advisors, for more than one name) and Co-advisor.
   The labels on lines 3 and 4 are shown lighter than the text after them.
   Data comes from the Education section of _data/cv.yml
-  (fields: institution, studyType, area, dissertation, thesis, advisor, advisors, co_advisor, start_date, end_date).
+  (fields: institution, studyType, area, dissertation, thesis, advisor, advisors, co_advisor, start_date, end_date, expected).
+  expected: true marks a degree that is not conferred yet: "(expected)" after the end date and "Dissertation (defended)" as the label of the dissertation line.
   Dates are written there as YYYY-MM and shown here as YYYY.MM; an entry without end_date shows "Present".
 {% endcomment %}
 
@@ -64,7 +65,7 @@
     <li class="list-group-item" style="padding: 0.6rem 0">
       <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem">
         <strong>{{ entry.institution }}</strong>
-        <span style="white-space: nowrap">{{ start_text }} - {{ end_text }}</span>
+        <span style="white-space: nowrap">{{ start_text }} - {{ end_text }}{% if entry.expected %} (expected){% endif %}</span>
       </div>
       <div>
         {{ entry.studyType }}
@@ -72,7 +73,7 @@
       </div>
       {% if entry.dissertation %}
         <div style="margin-top: 0.25rem; font-size: 0.9em">
-          <span style="opacity: 0.6">Dissertation</span>&ensp;<em>{{ entry.dissertation }}</em>
+          <span style="opacity: 0.6">Dissertation{% if entry.expected %} (defended){% endif %}</span>&ensp;<em>{{ entry.dissertation }}</em>
         </div>
       {% endif %}
       {% if entry.thesis %}

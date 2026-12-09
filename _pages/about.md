@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Ph.D. in Engineering, Department of Electrical Engineering and Computer Science, DGIST
+subtitle: Ph.D. candidate (dissertation defended), Department of Electrical Engineering and Computer Science, DGIST
 
 profile:
   align: left
@@ -71,7 +71,7 @@ latest_posts:
 
 {% include cv_pdf_version.liquid %}
 
-I received my Ph.D. in Engineering from the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), South Korea, where I was advised by [Prof. Ji-Woong Choi](https://scholar.google.com/citations?user=V2I9oYMAAAAJ) and co-advised by [Dr. Jong-Cheol Rah](https://scholar.google.com/citations?user=xEKW7aoAAAAJ).
+I am a Ph.D. candidate in the Department of Electrical Engineering and Computer Science at Daegu Gyeongbuk Institute of Science and Technology (DGIST), South Korea, advised by [Prof. Ji-Woong Choi](https://scholar.google.com/citations?user=V2I9oYMAAAAJ) and co-advised by [Dr. Jong-Cheol Rah](https://scholar.google.com/citations?user=xEKW7aoAAAAJ). I have defended my dissertation and expect to receive my Ph.D. in Engineering in February 2027.
 
 I analyze time-series neural recordings (such as spikes, LFP, and EEG) and develop analytical methods to characterize complex neural signals. I apply and develop deep learning frameworks for decoding neural population activity, decomposing signals into periodic (oscillatory) and aperiodic (non-oscillatory) components at high temporal resolution, and predicting behavioral states from multimodal data. I also work on cross-modal knowledge distillation, which maintains comparable predictive performance when some modalities are unavailable.
 

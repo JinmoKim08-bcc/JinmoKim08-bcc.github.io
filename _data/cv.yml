@@ -1,6 +1,6 @@
 cv:
   name: Jinmo Kim
-  label: Ph.D.
+  label: Ph.D. Candidate
   email: jmkim@dgist.ac.kr
   # location: Daegu, Korea
   # summary: Ph.D. candidate at DGIST developing signal processing and deep learning methods for neural time series, with a focus on the periodic and aperiodic components of neural activity in Parkinson's disease and decision making.
@@ -19,7 +19,8 @@ cv:
         advisor: Prof. Ji-Woong Choi
         co_advisor: Dr. Jong-Cheol Rah
         start_date: 2019-02
-        end_date: 2026-02
+        end_date: 2027-02
+        expected: true # degree not conferred yet: shows "(expected)" after the end date and "Dissertation (defended)" as the dissertation label. Delete this line after graduation.
 
       - institution: Daegu Gyeongbuk Institute of Science and Technology (DGIST)
         studyType: B.S.
