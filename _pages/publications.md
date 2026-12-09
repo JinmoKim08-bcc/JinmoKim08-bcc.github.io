@@ -63,9 +63,14 @@ nav_order: 2
 - J.-W. Choi, J. Kim, C.-Y. Moon, "Learning Method, Apparatus, and Computer Program for Artificial Neural Network Estimating Motor Intention from Spinal Cord Neural Signals"
 - J.-W. Choi, J.-C. Rah, J. Kim, J.-W. Yu, E. Kim, H. Jang, "Method and Apparatus for Learning an Artificial Neural Network to Extract Specific Components from Time-series Brain Signals"
 
+## Preprints & Under Review
+
+<!-- "\*" is an escaped asterisk (equal contribution); without the backslash it would start italic text. -->
+
+1. <u>J. Kim</u>\*, C. Moon\*, J. Park, K.-I. Jang, J. So, H.-J. Kim†, J.-W. Choi†, "PriFact: Factorized representation learning with privileged EMG guidance for motor intention decoding from electrospinograms," _IEEE Journal of Biomedical and Health Informatics_ (in revision)
+2. Y. Kim\*, <u>J. Kim</u>\*, I. S. Choi, J. Lee, Y.-S. Yang, J. H. Choi, J.-W. Choi†, J.-C. Rah†, "Muscarinic signaling sustains delay-period selectivity in prefrontal cortex by preserving thalamic drive," _bioRxiv_, 2026. [doi:10.64898/2026.10.20.760355](https://www.biorxiv.org/lookup/doi/10.64898/2026.10.20.760355)
+
 ## In Preparation
 
-1. PriFact: Factorized Representation Learning with Privileged EMG Guidance for Motor Intention Decoding from Electrospinograms (under review)
-2. Muscarinic signaling sustains delay-period selectivity in prefrontal cortex by preserving thalamic drive (preprint)
-3. The cortical mechanism of cooperative behavior in social decision-making
-4. Sliding window harmonic regression model (SHARM) for stimulation artifact removal
+1. The cortical mechanism of cooperative behavior in social decision-making
+2. Sliding window harmonic regression model (SHARM) for stimulation artifact removal
