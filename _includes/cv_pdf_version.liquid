@@ -1,0 +1,15 @@
+{% comment %}
+  Makes every link to the CV PDF open the latest file instead of a copy the visitor's browser saved earlier.
+  It adds "?v=<time the site was built>" to those links; the number changes with each push, so the browser
+  treats the PDF as a new address and downloads it again. Included from _pages/about.md and _includes/cv/education.liquid.
+  If the PDF file name changes, update the name in the selector below.
+{% endcomment %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('a[href*="/assets/pdf/CV_Jinmo"]').forEach(function (link) {
+      if (link.href.indexOf("?v=") === -1) {
+        link.href = link.href + "?v={{ site.time | date: '%Y%m%d%H%M%S' }}";
+      }
+    });
+  });
+</script>
